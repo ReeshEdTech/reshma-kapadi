@@ -1,0 +1,2 @@
+pdf.js 3.11.174 (Mozilla), tesseract.js 5.1.1, tesseract.js-core 5.1.1 and the English Tesseract data are used under the Apache License 2.0.
+https://www.apache.org/licenses/LICENSE-2.0
